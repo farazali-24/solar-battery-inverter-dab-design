@@ -1,0 +1,25 @@
+# PLECS generated and cached files
+*.plecs~
+*.bak
+*_codegen/
+slprj/
+
+# MATLAB temporary files
+*.asv
+*.autosave
+*.mex*
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
